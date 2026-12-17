@@ -7,13 +7,18 @@ or third party services using a laptop or any device with set of storage plugged
 
 
 next move:
-- project folder structure
+- project folder structure --- current
 - database design (design then implement on postgres)
 - main server init
 
 ### system requirement
 - sync datas across devices
 - manage storages
+
+### components
+- client (mobile, desktop, web)
+- sync server (manage storages...)
+- storages
 
 
 ![sync](./docs/images/sysqrch.png)
