@@ -7,7 +7,10 @@ or third party services using a laptop or any device with set of storage plugged
 
 
 next move:
-- project folder structure --- current
+- project folder structure --- done
+- create projects (dart create ...) -- current
+- stup monorepo
+- fix dependecie resolution in jasper proj
 - database design (design then implement on postgres)
 - main server init
 
