@@ -1,0 +1,18 @@
+name: _
+publish_to: none
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  rps: 0.11.0
+
+workspace:
+  - packages/shared
+  - clients/app
+  - clients/web_app
+  - services/sync_server
+  - services/storage_manager_service
+  - services/auth_service 
+
+scripts:
+  get: fvm dart pub get
