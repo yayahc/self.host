@@ -6,21 +6,13 @@ and keep safe my datas at home on my local network then I can sync securly witho
 or third party services using a laptop or any device with set of storage plugged on it.
 
 
-next move:
-- project folder structure --- done
-- create projects (dart create ...) -- done
-- steup monorepo -- done
-- fix dependecie resolution in jasper proj -- done
-- database design (design then implement on postgres)
-- main server init
-
 ### system requirement
-- sync datas across devices
+- sync datas across clients 
 - manage storages
 
-### components
+### main components
 - client (mobile, desktop, web)
-- sync server (manage storages...)
+- device (for hosting)
 - storages
 
 
