@@ -16,7 +16,7 @@ or third party services using a laptop or any device with set of storage plugged
 - storages
 
 
-![sync](./docs/images/sysqrch.png)
+![sync](./docs/images/sysqrchv2.png)
 
 database: postgres  
 lang: dart  
